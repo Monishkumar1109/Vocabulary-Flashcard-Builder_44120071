@@ -1,0 +1,63 @@
+word,part_of_speech,meaning,level,learned
+abandon,Verb,to leave someone or something completely,Basic,No
+abundant,Adjective,existing in large quantities,Basic,No
+accurate,Adjective,correct and free from mistakes,Basic,Yes
+ancient,Adjective,belonging to a very distant past,Basic,Yes
+bank,Noun,land alongside a river or lake,Basic,No
+brave,Adjective,ready to face danger without showing fear,Basic,Yes
+brief,Adjective,lasting only a short time,Basic,Yes
+calm,Adjective,peaceful and free from worry,Basic,Yes
+courage,Noun,the ability to do something that frightens you,Basic,No
+fragile,Adjective,easily broken or damaged,Basic,No
+generous,Adjective,willing to give more than is expected,Basic,No
+honest,Adjective,truthful and sincere,Basic,Yes
+huge,Adjective,extremely large,Basic,Yes
+improve,Verb,to make or become better,Basic,No
+modest,Adjective,not boastful about your own abilities,Basic,No
+observe,Verb,to watch something carefully,Basic,No
+obvious,Adjective,easily seen or understood,Basic,No
+rapid,Adjective,happening very quickly,Basic,No
+reluctant,Adjective,unwilling and hesitant,Basic,No
+silent,Adjective,making no sound,Basic,Yes
+ambiguous,Adjective,open to more than one interpretation,Intermediate,No
+benevolent,Adjective,kind and well-meaning,Intermediate,No
+candid,Adjective,truthful and straightforward,Intermediate,No
+cautious,Adjective,careful to avoid danger or mistakes,Intermediate,No
+compelling,Adjective,powerfully holding interest or attention,Intermediate,No
+diligent,Adjective,showing careful and persistent effort,Intermediate,No
+eloquent,Adjective,fluent and persuasive in speaking or writing,Intermediate,No
+frugal,Adjective,careful about spending money,Intermediate,No
+hinder,Verb,to create difficulties that delay or obstruct,Intermediate,No
+inevitable,Adjective,certain to happen and impossible to avoid,Intermediate,No
+lenient,Adjective,more merciful or tolerant than expected,Intermediate,No
+meticulous,Adjective,showing great attention to detail,Intermediate,No
+mitigate,Verb,to make something less severe or serious,Intermediate,No
+obsolete,Adjective,no longer produced or used,Intermediate,No
+pragmatic,Adjective,dealing with things sensibly and realistically,Intermediate,No
+resilient,Adjective,able to recover quickly from difficulties,Intermediate,No
+scrutinize,Verb,to examine something very carefully,Intermediate,No
+skeptical,Adjective,doubtful about the truth of something,Intermediate,No
+tenacious,Adjective,holding firmly to a purpose or position,Intermediate,No
+verbose,Adjective,using more words than needed,Intermediate,No
+vivid,Adjective,"producing strong, clear images in the mind",Intermediate,No
+zealous,Adjective,full of energy and enthusiasm for a cause,Intermediate,No
+aberration,Noun,a departure from what is normal or expected,Advanced,No
+acrimonious,Adjective,angry and bitter in speech or manner,Advanced,No
+alacrity,Noun,brisk and cheerful readiness,Advanced,No
+ameliorate,Verb,to make something bad better,Advanced,No
+capricious,Adjective,given to sudden changes of mood or behaviour,Advanced,No
+ephemeral,Adjective,lasting for a very short time,Advanced,No
+garrulous,Adjective,excessively talkative,Advanced,No
+iconoclast,Noun,a person who attacks cherished beliefs or institutions,Advanced,No
+laconic,Adjective,using very few words,Advanced,No
+magnanimous,Adjective,generous and forgiving towards a rival,Advanced,No
+obfuscate,Verb,to make something unclear or hard to understand,Advanced,No
+perfunctory,Adjective,done with minimum effort or thought,Advanced,No
+pernicious,Adjective,harmful in a gradual or hidden way,Advanced,No
+quixotic,Adjective,extremely idealistic and unrealistic,Advanced,No
+recalcitrant,Adjective,stubbornly resisting authority or control,Advanced,No
+sycophant,Noun,a person who flatters others to gain advantage,Advanced,No
+truculent,Adjective,eager to argue or fight,Advanced,No
+ubiquitous,Adjective,present or found everywhere,Advanced,No
+venerate,Verb,to regard with great respect,Advanced,No
+vindicate,Verb,to clear someone of blame or suspicion,Advanced,No

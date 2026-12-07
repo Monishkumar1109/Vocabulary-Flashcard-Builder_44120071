@@ -1,0 +1,151 @@
+word,part_of_speech,meaning,level,learned
+abandon,Verb,to leave someone or something completely,Basic,No
+abundant,Adjective,existing in large quantities,Basic,No
+accurate,Adjective,correct and free from mistakes,Basic,Yes
+achieve,Verb,to succeed in reaching a goal,Basic,Yes
+adapt,Verb,to change to suit new conditions,Basic,No
+admire,Verb,to regard someone with respect and approval,Basic,Yes
+ancient,Adjective,belonging to a very distant past,Basic,Yes
+anxious,Adjective,worried or nervous about something uncertain,Basic,No
+arrange,Verb,to put things in a particular order,Basic,No
+attempt,Verb,to try to do something,Basic,No
+average,Adjective,"typical or ordinary, neither high nor low",Basic,No
+bank,Noun,land alongside a river or lake,Basic,No
+brave,Adjective,ready to face danger without showing fear,Basic,Yes
+brief,Adjective,lasting only a short time,Basic,Yes
+calm,Adjective,peaceful and free from worry,Basic,Yes
+cheerful,Adjective,noticeably happy and optimistic,Basic,No
+clever,Adjective,quick to understand and learn,Basic,Yes
+complex,Adjective,made up of many connected parts and hard to understand,Basic,No
+conceal,Verb,to hide something from view or knowledge,Basic,No
+courage,Noun,the ability to do something that frightens you,Basic,No
+depart,Verb,"to leave a place, especially to start a journey",Basic,No
+determine,Verb,to find out or decide something exactly,Basic,No
+eager,Adjective,strongly wanting to do or have something,Basic,Yes
+encourage,Verb,to give someone support or confidence,Basic,No
+essential,Adjective,absolutely necessary,Basic,No
+familiar,Adjective,well known from long or close contact,Basic,No
+fortunate,Adjective,having good luck,Basic,No
+fragile,Adjective,easily broken or damaged,Basic,No
+gather,Verb,to bring or come together in one place,Basic,Yes
+generous,Adjective,willing to give more than is expected,Basic,No
+gradual,Adjective,happening slowly and by small steps,Basic,No
+hesitate,Verb,to pause before doing something because of uncertainty,Basic,No
+honest,Adjective,truthful and sincere,Basic,Yes
+huge,Adjective,extremely large,Basic,Yes
+ignore,Verb,to pay no attention to something,Basic,No
+improve,Verb,to make or become better,Basic,No
+journey,Noun,an act of travelling from one place to another,Basic,No
+liberty,Noun,the freedom to live as one chooses,Basic,No
+mention,Verb,to refer to something briefly,Basic,No
+modest,Adjective,not boastful about your own abilities,Basic,No
+neglect,Verb,to fail to give proper care or attention to,Basic,No
+observe,Verb,to watch something carefully,Basic,No
+obvious,Adjective,easily seen or understood,Basic,No
+ordinary,Adjective,with nothing special or unusual about it,Basic,Yes
+patient,Adjective,able to wait calmly without getting annoyed,Basic,No
+prevent,Verb,to stop something from happening,Basic,No
+rapid,Adjective,happening very quickly,Basic,No
+refuse,Verb,to say that you will not do or accept something,Basic,No
+reluctant,Adjective,unwilling and hesitant,Basic,No
+silent,Adjective,making no sound,Basic,Yes
+adept,Adjective,very skilled at something,Intermediate,Yes
+adversity,Noun,difficulties or misfortune,Intermediate,No
+alleviate,Verb,to make pain or a problem less severe,Intermediate,No
+ambiguous,Adjective,open to more than one interpretation,Intermediate,No
+ambivalent,Adjective,having mixed feelings about something,Intermediate,No
+arbitrary,Adjective,based on random choice rather than reason,Intermediate,No
+authentic,Adjective,genuine and not copied,Intermediate,Yes
+benevolent,Adjective,kind and well-meaning,Intermediate,No
+blunt,Adjective,direct and honest in a way that may upset people,Intermediate,No
+candid,Adjective,truthful and straightforward,Intermediate,No
+cautious,Adjective,careful to avoid danger or mistakes,Intermediate,No
+coherent,Adjective,logical and clearly connected,Intermediate,No
+compelling,Adjective,powerfully holding interest or attention,Intermediate,No
+conspicuous,Adjective,easily seen and attracting attention,Intermediate,No
+contemplate,Verb,to think about something deeply for a long time,Intermediate,No
+deteriorate,Verb,to become worse over time,Intermediate,No
+diligent,Adjective,showing careful and persistent effort,Intermediate,No
+discreet,Adjective,careful about what you say or do to avoid embarrassment,Intermediate,No
+elaborate,Adjective,detailed and complicated in design,Intermediate,No
+eloquent,Adjective,fluent and persuasive in speaking or writing,Intermediate,No
+elusive,Adjective,"difficult to find, catch or achieve",Intermediate,No
+empathy,Noun,the ability to understand and share another person's feelings,Intermediate,No
+endorse,Verb,to publicly declare support for something,Intermediate,No
+exemplify,Verb,to be a typical example of something,Intermediate,No
+feasible,Adjective,possible to do and likely to be achieved,Intermediate,No
+frugal,Adjective,careful about spending money,Intermediate,No
+gullible,Adjective,easily tricked or persuaded to believe something,Intermediate,No
+hinder,Verb,to create difficulties that delay or obstruct,Intermediate,No
+impartial,Adjective,treating all sides fairly without favouring any,Intermediate,No
+inevitable,Adjective,certain to happen and impossible to avoid,Intermediate,No
+inherent,Adjective,existing as a natural and permanent part of something,Intermediate,No
+lenient,Adjective,more merciful or tolerant than expected,Intermediate,No
+meticulous,Adjective,showing great attention to detail,Intermediate,No
+mitigate,Verb,to make something less severe or serious,Intermediate,No
+negligible,Adjective,so small that it is not worth considering,Intermediate,No
+novice,Noun,a person who is new and inexperienced at something,Intermediate,No
+obsolete,Adjective,no longer produced or used,Intermediate,No
+plausible,Adjective,seeming reasonable and likely to be true,Intermediate,No
+pragmatic,Adjective,dealing with things sensibly and realistically,Intermediate,No
+prudent,Adjective,acting with care and good judgement about the future,Intermediate,No
+resilient,Adjective,able to recover quickly from difficulties,Intermediate,No
+scrutinize,Verb,to examine something very carefully,Intermediate,No
+skeptical,Adjective,doubtful about the truth of something,Intermediate,No
+tenacious,Adjective,holding firmly to a purpose or position,Intermediate,No
+tentative,Adjective,"not certain or fixed, made without full confidence",Intermediate,No
+trivial,Adjective,of little value or importance,Intermediate,Yes
+verbose,Adjective,using more words than needed,Intermediate,No
+vivid,Adjective,"producing strong, clear images in the mind",Intermediate,No
+volatile,Adjective,likely to change suddenly or become unstable,Intermediate,No
+zealous,Adjective,full of energy and enthusiasm for a cause,Intermediate,No
+aberration,Noun,a departure from what is normal or expected,Advanced,No
+abstemious,Adjective,sparing in eating and drinking,Advanced,No
+acquiesce,Verb,to accept something reluctantly without protest,Advanced,No
+acrimonious,Adjective,angry and bitter in speech or manner,Advanced,No
+admonish,Verb,to warn or reprimand someone firmly,Advanced,No
+alacrity,Noun,brisk and cheerful readiness,Advanced,No
+ameliorate,Verb,to make something bad better,Advanced,No
+anachronism,Noun,something placed in the wrong historical period,Advanced,No
+antipathy,Noun,a deep-seated feeling of dislike,Advanced,No
+apathy,Noun,"lack of interest, enthusiasm or concern",Advanced,No
+austere,Adjective,"severe or strict in manner, or plain and simple in style",Advanced,No
+belligerent,Adjective,hostile and aggressive,Advanced,No
+bolster,Verb,to support or strengthen,Advanced,No
+cacophony,Noun,"a harsh mixture of loud, unpleasant sounds",Advanced,No
+capricious,Adjective,given to sudden changes of mood or behaviour,Advanced,No
+circumspect,Adjective,careful to consider all risks before acting,Advanced,No
+clandestine,Adjective,"kept secret, often because it is illegal",Advanced,No
+cogent,Adjective,"clear, logical and convincing",Advanced,No
+corroborate,Verb,to confirm something with additional evidence,Advanced,No
+decorum,Noun,polite and proper behaviour,Advanced,No
+deleterious,Adjective,causing harm or damage,Advanced,No
+disparate,Adjective,so different that comparison is difficult,Advanced,No
+ebullient,Adjective,overflowing with enthusiasm,Advanced,No
+enigmatic,Adjective,mysterious and difficult to understand,Advanced,No
+ephemeral,Adjective,lasting for a very short time,Advanced,No
+equanimity,Noun,mental calmness in difficult situations,Advanced,No
+fastidious,Adjective,very attentive to detail and hard to please,Advanced,No
+garrulous,Adjective,excessively talkative,Advanced,No
+gregarious,Adjective,fond of company and sociable,Advanced,No
+iconoclast,Noun,a person who attacks cherished beliefs or institutions,Advanced,No
+inscrutable,Adjective,impossible to understand or interpret,Advanced,No
+laconic,Adjective,using very few words,Advanced,No
+magnanimous,Adjective,generous and forgiving towards a rival,Advanced,No
+nefarious,Adjective,wicked or criminal,Advanced,No
+obfuscate,Verb,to make something unclear or hard to understand,Advanced,No
+obstinate,Adjective,stubbornly refusing to change one's opinion,Advanced,No
+ostentatious,Adjective,designed to impress by showing off wealth or status,Advanced,No
+paradigm,Noun,a typical model or pattern of something,Advanced,No
+penchant,Noun,a strong liking for something,Advanced,No
+perfunctory,Adjective,done with minimum effort or thought,Advanced,No
+pernicious,Adjective,harmful in a gradual or hidden way,Advanced,No
+placate,Verb,to make someone less angry,Advanced,No
+prodigal,Adjective,spending resources freely and recklessly,Advanced,No
+quixotic,Adjective,extremely idealistic and unrealistic,Advanced,No
+recalcitrant,Adjective,stubbornly resisting authority or control,Advanced,No
+sycophant,Noun,a person who flatters others to gain advantage,Advanced,No
+truculent,Adjective,eager to argue or fight,Advanced,No
+ubiquitous,Adjective,present or found everywhere,Advanced,No
+venerate,Verb,to regard with great respect,Advanced,No
+vindicate,Verb,to clear someone of blame or suspicion,Advanced,No
